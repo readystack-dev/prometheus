@@ -6,13 +6,13 @@
 
 # Prometheus: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/prometheus:v3.16.0-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/prometheus:v3.16.0-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v3.16.0-CE-ubuntu24.04-r4](https://github.com/readystack-dev/prometheus/releases/tag/v3.16.0-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/prometheus:v3.16.0-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/prometheus/tags), manifest digest `sha256:9c5c22442864bc05e0e0c197e131e31c30b56da95a342501687f9f950770e3fe`
+- Release: [v3.16.0-CE-ubuntu24.04-r5](https://github.com/readystack-dev/prometheus/releases/tag/v3.16.0-CE-ubuntu24.04-r5)
+- Image: [`docker.io/readystack/prometheus:v3.16.0-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/prometheus/tags), manifest digest `sha256:ffbad28977ad7743529cb413daf8de1c03569e49ee1fb7795192cbbd3c744553`
 - Product page: https://readystack.dev/products/prometheus
 - Source and build recipe: https://readystack.dev/products/prometheus/recipe
-- Build trail: https://readystack.dev/products/prometheus/trail/v3.16.0-CE-ubuntu24.04-r4
+- Build trail: https://readystack.dev/products/prometheus/trail/v3.16.0-CE-ubuntu24.04-r5
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=prometheus
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/prometheus/prome
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-22 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 11 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`nobody`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-22; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/prometheus.
@@ -45,7 +45,7 @@ Prometheus is distributed under its upstream licence (Apache-2.0); the kit conta
 
 ## Download
 
-From the [v3.16.0-CE-ubuntu24.04-r4 release](https://github.com/readystack-dev/prometheus/releases/tag/v3.16.0-CE-ubuntu24.04-r4): `ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.tar.gz` (594.3 MB), SHA-256 `6e0a4bc93fb93c3ca3313f92f6114ae57c9c98163792e9fdcdb506dac253ee6a`.
+From the [v3.16.0-CE-ubuntu24.04-r5 release](https://github.com/readystack-dev/prometheus/releases/tag/v3.16.0-CE-ubuntu24.04-r5): `ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.tar.gz` (594.2 MB), SHA-256 `aae7a8462f829a15a4da2fde5c7956ee86ac7936e12f26a4c385edc9dbe30444`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.rebuild.json.sigstore ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.rebuild.json
+  --bundle ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.rebuild.json.sigstore ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.tar.gz
-cd v3.16.0-CE-ubuntu24.04-r4
+tar -xpzf ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.tar.gz
+cd v3.16.0-CE-ubuntu24.04-r5
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

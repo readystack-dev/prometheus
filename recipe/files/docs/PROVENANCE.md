@@ -1,4 +1,4 @@
-# Provenance — Prometheus (`v3.16.0-CE-ubuntu24.04-r4`)
+# Provenance — Prometheus (`v3.16.0-CE-ubuntu24.04-r5`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1795161192` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796194258` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/prometheus:v3.16.0-CE-ubuntu24.04-r4` — index digest `sha256:11973f133696e92b6dba03aaac57cfdf5c076c80ab8ccf94b0d2d9df5a204589` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:9c5c22442864bc05e0e0c197e131e31c30b56da95a342501687f9f950770e3fe` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/prometheus:v3.16.0-CE-ubuntu24.04-r5` — index digest `sha256:d6bc5d6ce046aaa657f451d394fadff2c248096853f3e0f4ca7f823600db38be` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:ffbad28977ad7743529cb413daf8de1c03569e49ee1fb7795192cbbd3c744553` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/prometheus:v3.16.0-CE-ubuntu24.04-r4`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/prometheus:v3.16.0-CE-ubuntu24.04-r5`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/prometheus/trail/v3.16.0-CE-ubuntu24.04-r4.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.trail.json`, published beside this archive and signed with the release key (`ReadyStack-prometheus-v3.16.0-CE-ubuntu24.04-r5.trail.json.sigstore`), and readable at https://readystack.dev/products/prometheus/trail/v3.16.0-CE-ubuntu24.04-r5.
 

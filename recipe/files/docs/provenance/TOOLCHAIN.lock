@@ -37,7 +37,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1143,
+  "chain_id": 1352,
   "dep_bumps": [
     {
       "module": "golang.org/x/crypto",
@@ -73,7 +73,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -101,16 +101,16 @@
     "go_version_required": "1.25.0",
     "ref": "v3.16.0",
     "repo": "https://github.com/prometheus/prometheus",
-    "source_date_epoch": 1795161192,
+    "source_date_epoch": 1796194258,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v3.16.0-CE-ubuntu24.04-r4 was cut (2026-11-20T07:53:12Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e2e28adeee2c, dated 2026-11-05T15:06:51Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v3.16.0-CE-ubuntu24.04-r5 was cut (2026-12-02T06:50:58Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e2e28adeee2c, dated 2026-11-05T15:06:51Z (source.commit_epoch).",
     "vendor_build": {
       "cmds": [
         "make assets-compress"
       ],
       "node_dist": {
-        "sha256": "061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2",
-        "version": "24.22.3"
+        "sha256": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
+        "version": "24.23.0"
       },
       "node_version": "24",
       "tooling": [
