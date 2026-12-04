@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:ffbad28977ad7743529cb413daf8de1c03569e49ee1fb7795192cbbd3c744553
-config_digest=sha256:443cc8ab704b08c0f81fb1a0c3a1c1d9defbb6569c5f292d343ae04a1bc8d45d
-tag=readystack/prometheus:v3.16.0-CE-ubuntu24.04-r5
+image_manifest_digest=sha256:56a481a626d14d52d99f1c59cf36d0f4e0bb6ad0b8d4b3b047162b27fa8b164b
+config_digest=sha256:f7621388ab793e263671d5857882aae50826742365f5bf10e7231e8f63ef525e
+tag=readystack/prometheus:v3.16.0-CE-ubuntu24.04-r6
 probe_port=9090
 probe_path=/-/healthy
 probe_timeout=180

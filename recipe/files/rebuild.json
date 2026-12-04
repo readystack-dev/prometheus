@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796194258,
-    "tree_hash": "sha256:f7a0317ede57a74b494cbe823946b7fe19da38a75bed380d87692f93a1b8a92b"
+    "source_date_epoch": 1796332969,
+    "tree_hash": "sha256:89226f78e4baa47cc9d1c6087c2cd03b20a07ae79cd5ad212b5e50d5875ad802"
   },
   "probe": {
     "http_path": "/-/healthy",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:443cc8ab704b08c0f81fb1a0c3a1c1d9defbb6569c5f292d343ae04a1bc8d45d",
-    "image_manifest_digest": "sha256:ffbad28977ad7743529cb413daf8de1c03569e49ee1fb7795192cbbd3c744553",
-    "name": "docker.io/readystack/prometheus:v3.16.0-CE-ubuntu24.04-r5"
+    "config_digest": "sha256:f7621388ab793e263671d5857882aae50826742365f5bf10e7231e8f63ef525e",
+    "image_manifest_digest": "sha256:56a481a626d14d52d99f1c59cf36d0f4e0bb6ad0b8d4b3b047162b27fa8b164b",
+    "name": "docker.io/readystack/prometheus:v3.16.0-CE-ubuntu24.04-r6"
   }
 }
